@@ -38,7 +38,7 @@ export const 멈춤 = `
 `;
 
 // 5. 쓰는 모델
-export const 모델 = "@cf/meta/llama-3.1-8b-instruct";
+export const 모델 = "@cf/google/gemma-4-26b-a4b-it";
 
 // 6. 화면에 보일 글
 export const 화면 = {
